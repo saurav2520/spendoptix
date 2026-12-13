@@ -1,0 +1,8 @@
+assumption_id,assumption,rationale
+A01,"Dainik Bhaskar digital flagship is Hindi unless a regional edition is explicitly named.","Dainik Bhaskar's primary brand and largest audience are Hindi-language; bhaskar.com is not a Marathi-first property."
+A02,"Zee News is a Hindi news channel, not Punjabi.","Zee News is publicly positioned as a Hindi news channel."
+A03,"JioHotstar primary CTV inventory is direct/proprietary, not open programmatic.","Public supply-chain analysis confirms primary inventory does not flow through independent SSPs[reference:3]."
+A04,"Netflix India CTV is not standard open programmatic; access is via select partnerships and Netflix's own platform.","Netflix India ad tier is available through select partnerships and its own ad platform, not open DSP access[reference:4]."
+A05,"NDTV App inventory is programmatically accessible.","NDTV ads.txt lists Google, PubMatic, Rubicon, Taboola, OpenX, SpotX, and others as direct/reseller partners[reference:5]."
+A06,"Reach figures are treated as national unless otherwise stated.","No state/region dimension exists in the sample; national reach cannot be used for UP-specific planning."
+A07,"Income split for tv9hindi.com should sum to 100%; the 101% is a data quality error.","Standard audience splits must sum to 100%."

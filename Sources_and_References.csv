@@ -1,0 +1,9 @@
+row_or_issue,source_type,url_or_file,finding,date_accessed
+JioHotstar CTV (Row 2),Public supply-chain analysis,https://ctv.stratpulsetechlabs.com/kb/ctv-basics/ctv-ecosystem/ctv-supply-chain-transparency.html,"JioHotstar primary CTV inventory does not flow through independent SSPs; app-ads.txt / sellers.json applies only to SSP-accessed subset, not direct programmatic infrastructure.",2026-12-13
+Netflix CTV (Row 5),Public ad-tier analysis,https://ctv.stratpulsetechlabs.com/kb/monetisation/revenue-models/netflix-disney-ad-tiers-india.html,"Netflix India ad-supported inventory is available through select partnerships and its own ad platform; open programmatic is not standard. Reach is constrained by India subscriber base.",2026-12-13
+NDTV App (Row 11),Ads.txt / media index,https://thalamus.kochava.com/buyers/3edfa20b-3020-4f6b-a0c6-178e4c7e493f/adstxt,"NDTV ads.txt lists Google, PubMatic, Rubicon, AppNexus, ContextWeb, Taboola, OpenX, SpotX, and others as direct/reseller partners.",2026-12-13
+NDTV App (Row 11),Sellers.json reference,https://well-known.dev/sellers/rev.iq/YLzZ10reCiAJy_qyWumEdfvZiSk,"Sellers.json record exists for New Delhi Television Limited, ndtv.com.",2026-12-13
+Language issue (Row 8),Public brand positioning,N/A (public knowledge),"Zee News is a Hindi news channel; the row's 'Punjabi' label is incorrect.",2026-12-13
+Language issue (Row 6),Public brand positioning,N/A (public knowledge),"Dainik Bhaskar's digital flagship bhaskar.com is predominantly Hindi; the row's 'Marathi' label is incorrect.",2026-12-13
+Audience split (tv9hindi.com),Provided sample data,N/A,"Income split sums to 101% (4+12+27+33+25), which violates the sum-to-100% rule.",2026-12-13
+Duplicate reach (NDTV, Dainik Bhaskar, Way2News),Sample data inspection,N/A,"Multiple rows share the same parent brand; summing them double-counts audience without a deduplication identifier.",2026-12-13
